@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Tumble Yard — Sandbox Fisika</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="hud-left">
+      <span id="mode-name">TUMBLE YARD</span>
+      <span id="timer-text" class="pill">∞</span>
+    </div>
+    <div class="hud-mid">
+      <span id="progress-wrap"><span id="progress-text">Siap bermain</span>
+        <span id="progress-bar"><span id="progress-fill"></span></span>
+      </span>
+      <span id="message-text"></span>
+    </div>
+    <div class="hud-right">
+      <span id="budget-text" class="pill">$1000</span>
+      <span id="score-text" class="pill">0</span>
+    </div>
+  </header>
+  <div id="stage">
+    <canvas id="game-canvas" width="1280" height="656"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlay-panel">
+        <h1 id="overlay-title"></h1>
+        <div id="overlay-body"></div>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+  </div>
+  <footer id="help">
+    Drag mouse membangun balok · 1–9 ganti material · B bola · K penghancur · V pendulum · D domino · X hapus · H tarik/lempar · Spasi gempa · E ledakan · G gravitasi · W angin · R reset · P jeda
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
